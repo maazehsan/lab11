@@ -1,2 +1,2 @@
 print("Hello worldsssssss")
-gb = mb/1024
+gb = round(mb/1024)
